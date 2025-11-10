@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Setup Audit Trail">
+        <lightning-datatable
+            key-field="Id"
+            data={records}
+            columns={columns}
+            onrowselection={handleRowSelection}>
+        </lightning-datatable>
+        <div class="slds-p-top_medium">
+            <lightning-button label="Generate package.xml"
+                              onclick={generateXml}
+                              variant="brand">
+            </lightning-button>
+        </div>
+        <template if:true={xml}>
+            <lightning-textarea label="Generated package.xml" value={xml} readonly rows="10"></lightning-textarea>
+            <lightning-button label="Download XML" onclick={downloadXml}></lightning-button>
+        </template>
+    </lightning-card>
+</template>

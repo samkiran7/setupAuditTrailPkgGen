@@ -1,0 +1,16 @@
+# Salesforce DX and VS Code
+.sfdx/
+.vscode/
+.idea/
+node_modules/
+coverage/
+logs/
+scratch-orgs/
+.env
+*.log
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
